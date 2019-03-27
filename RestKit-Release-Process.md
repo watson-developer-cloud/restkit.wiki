@@ -27,6 +27,8 @@ RestKit Release Process
    ```
 - [ ] Create Release in GitHub repo.
   - [ ] Copy text from Changelog into the description.
-- [ ] Publish the release.
+- [ ] Publish the release in GitHub.
+- [ ] Publish the CocoaPod
+  - Follow the instructions on [the Cocoapods site](https://guides.cocoapods.org/making/making-a-cocoapod.html#release)
 - [ ] Create and publish coverage report
 
