@@ -13,11 +13,11 @@ RestKit Release Process
   ```
   pod lib lint IBMWatsonRestKit.podspec
   ```
-- [ ] Update Readme
+- [ ] Update README.md
 - [ ] Update CHANGELOG.md
 - [ ] Update version ids throughout (bump version?)
   - [ ] README.md
-  - [ ] Source/RestKit/RestRequest.swift
+  - [ ] IBMWatsonRestKit.podspec
 - [ ] Create a PR from release branch to `master` for the new release
 - [ ] When tests pass and PR review is complete, merge PR to master
 - [ ] Tag master commit with release id (Swift convention is to use lightweight tags) & push tag to github
