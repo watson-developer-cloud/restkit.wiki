@@ -9,6 +9,10 @@ RestKit Release Process
 - [ ] Assess coverage. Add new tests as needed
 - [ ] Test on Linux. Update / add tests as needed
   - [ ] Make sure the allTests array contains all the tests -- this is still manual
+- [ ] Make sure podspec is ready
+  ```
+  pod lib lint IBMWatsonRestKit.podspec
+  ```
 - [ ] Update Readme
 - [ ] Update CHANGELOG.md
 - [ ] Update version ids throughout (bump version?)
@@ -21,13 +25,8 @@ RestKit Release Process
    git tag <release-name>
    git push --tags
    ```
-- [ ] Build the binaries for Carthage download
-    ```
-    Scripts/generate-binaries.sh
-    ```
 - [ ] Create Release in GitHub repo.
   - [ ] Copy text from Changelog into the description.
-  - [ ] Attach the `RestKit.framework.zip` built above to the release.
 - [ ] Publish the release.
 - [ ] Create and publish coverage report
 
