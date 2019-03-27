@@ -29,6 +29,9 @@ RestKit Release Process
   - [ ] Copy text from Changelog into the description.
 - [ ] Publish the release in GitHub.
 - [ ] Publish the CocoaPod
-  - Follow the instructions on [the Cocoapods site](https://guides.cocoapods.org/making/making-a-cocoapod.html#release)
+  ```
+  pod trunk push IBMWatsonRestKit.podspec --allow-warnings
+  ```
+  - ref: [the Cocoapods site](https://guides.cocoapods.org/making/making-a-cocoapod.html#release)
 - [ ] Create and publish coverage report
 
